@@ -1,0 +1,42 @@
+<resources>
+    <string name="settings_title">Параметры tty-clock</string>
+
+    <string name="header_display">Настройки отображения</string>
+    <string name="option_seconds">Показывать секунды (-s)</string>
+    <string name="option_screensaver">Режим заставки (-S)</string>
+    <string name="option_box">Показывать рамку (-x)</string>
+    <string name="option_center">Центрировать часы (-c)</string>
+    <string name="option_rebound">Отскок часов (-r)</string>
+    <string name="option_hide_date">Скрыть дату (-D)</string>
+    <string name="option_blink">Мигающее двоеточие (-B)</string>
+
+    <string name="header_color">Настройки цвета</string>
+    <string name="label_color">Цвет часов (-C [0-7])</string>
+    <string name="option_bold">Мягкие цвета (-b)</string>
+
+    <string name="header_time_date">Время и дата</string>
+    <string name="option_12h">12-часовой формат (-t)</string>
+    <string name="option_utc">Использовать UTC (-u)</string>
+    <string name="label_date_format">Формат даты (-f)</string>
+
+    <string name="header_behavior">Поведение</string>
+    <string name="option_not_quit">Не выходить по нажатию (-n)</string>
+
+    <string name="header_scale">Масштаб</string>
+    <string name="label_vertical_scale">Вертикальный масштаб</string>
+    <string name="label_horizontal_scale">Горизонтальный масштаб</string>
+    <string name="label_clock_size">Размер часов (резервный)</string>
+    <string name="label_delay_ms">Задержка (мс) (-d)</string>
+    <string name="label_delay_ns">Доп. задержка (нс) (-a)</string>
+    <string name="btn_reset">Сброс</string>
+    <string name="btn_info">Инфо</string>
+    <string name="btn_start_clock">Запуск</string>
+
+    <string name="dialog_title">TTY-Clock для Android</string>
+    <string name="dialog_copyright">TTY-Clock 2 © Martin Duquesnoy (xorg62@gmail.com), Grey (grey@greytheory.net)\nПорт на Android от Mystery Cat\nВерсия: v1.1.0</string>
+    <string name="dialog_description">Реализация флагов tty-clock для Android.\nПоддерживаются: -s, -S, -x, -c, -C, -b, -t, -u, -r, -f, -n, -D, -B, -d.</string>
+    <string name="dialog_close">Закрыть</string>
+
+    <string name="invalid_format">Неверный формат</string>
+    <string name="am_pm_format">a</string>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!--
+         Уменьшаем масштаб до 1.6, чтобы не вылезало за маску иконки (Safe Zone).
+         Центр часов: X = 27, Y = 5.
+         Чтобы центр часов (27, 5) совпал с центром вьюпорта (54, 54):
+         translateX = 54 - 27 = 27
+         translateY = 54 - 5 = 49
+    -->
+    <group
+        android:name="clock_group"
+        android:pivotX="27"
+        android:pivotY="5"
+        android:scaleX="1.6"
+        android:scaleY="1.6"
+        android:translateX="27"
+        android:translateY="49">
+
+        <!-- Цифра 1 -->
+        <path android:fillColor="#00FF00" android:pathData="M8,0 h2 v10 h-2 z" />
+
+        <!-- Цифра 2 -->
+        <path android:fillColor="#00FF00" android:pathData="M14,0 h6 v2 h-6 z M18,2 h2 v4 h-2 z M14,4 h6 v2 h-6 z M14,6 h2 v4 h-2 z M14,8 h6 v2 h-6 z" />
+
+        <!-- Двоеточие -->
+        <path
+            android:name="colon"
+            android:fillColor="#00FF00"
+            android:pathData="M24,2 h2 v2 h-2 z M24,6 h2 v2 h-2 z" />
+
+        <!-- Цифра 0 -->
+        <path android:fillColor="#00FF00" android:pathData="M30,0 h6 v10 h-6 z M32,2 h2 v6 h-2 z" android:fillType="evenOdd" />
+
+        <!-- Цифра 0 -->
+        <path android:fillColor="#00FF00" android:pathData="M40,0 h6 v10 h-6 z M42,2 h2 v6 h-2 z" android:fillType="evenOdd" />
+
+    </group>
+</vector>

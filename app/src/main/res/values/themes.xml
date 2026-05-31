@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Ttyclock" parent="android:Theme.Material.Light.NoActionBar" />
+        <!-- Тема для анимации при запуске -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenAnimatedIcon">@drawable/avd_launcher_foreground</item>
+        <item name="windowSplashScreenBackground">#000000</item>
+        <item name="postSplashScreenTheme">@style/Theme.Ttyclock</item> <!-- Твоя основная тема -->
+
+        <!-- Длительность показа иконки (необязательно) -->
+        <item name="windowSplashScreenAnimationDuration">1000</item>
+    </style>
+</resources>

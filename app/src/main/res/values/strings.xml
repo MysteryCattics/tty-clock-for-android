@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name" translatable="false">tty-clock</string>
+    <string name="settings_title">tty-clock Parameters</string>
+
+    <string name="header_display">Display Options</string>
+    <string name="option_seconds">Show seconds (-s)</string>
+    <string name="option_screensaver">Screensaver mode (-S)</string>
+    <string name="option_box">Show box (-x)</string>
+    <string name="option_center">Center clock (-c)</string>
+    <string name="option_rebound">Rebound clock (-r)</string>
+    <string name="option_hide_date">Hide date (-D)</string>
+    <string name="option_blink">Blinking colon (-B)</string>
+
+    <string name="header_color">Color Options</string>
+    <string name="label_color">Clock color (-C [0-7])</string>
+    <string name="option_bold">Use bold colors (-b)</string>
+
+    <string name="header_time_date">Time &amp; Date Options</string>
+    <string name="option_12h">12h format (-t)</string>
+    <string name="option_utc">Use UTC time (-u)</string>
+    <string name="label_date_format">Date format (-f)</string>
+
+    <string name="header_behavior">Behavior Options</string>
+    <string name="option_not_quit">Don\'t quit on keypress (-n)</string>
+
+    <string name="header_scale">Scale Options</string>
+    <string name="label_vertical_scale">Vertical Mode Scale</string>
+    <string name="label_horizontal_scale">Horizontal Mode Scale</string>
+    <string name="label_clock_size">Clock Size (Fallback)</string>
+    <string name="label_delay_ms">Delay (ms) (-d)</string>
+    <string name="label_delay_ns">Additional Delay (ns) (-a)</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_info">Info</string>
+    <string name="btn_start_clock">Start Clock</string>
+
+    <string name="dialog_title">TTY-Clock for Android</string>
+    <string name="dialog_copyright">TTY-Clock by Martin Duquesnoy (xorg62@gmail.com), Grey (grey@greytheory.net) Android port by Mystery Cat Version: v1.1.0</string>
+    <string name="dialog_description">Implementation of tty-clock flags for Android.\n-s, -S, -x, -c, -C, -b, -t, -u, -r, -f, -n, -D, -B, -d are supported.</string>
+    <string name="dialog_close">Close</string>
+
+    <string name="invalid_format">Invalid Format</string>
+    <string name="am_pm_format">a</string>
+</resources>

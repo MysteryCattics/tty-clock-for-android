@@ -1,0 +1,42 @@
+<resources>
+    <string name="settings_title">Параметри tty-clock</string>
+
+    <string name="header_display">Налаштування відображення</string>
+    <string name="option_seconds">Показувати секунди (-s)</string>
+    <string name="option_screensaver">Режим заставки (-S)</string>
+    <string name="option_box">Показувати рамку (-x)</string>
+    <string name="option_center">Центрувати годинник (-c)</string>
+    <string name="option_rebound">Відскок годинника (-r)</string>
+    <string name="option_hide_date">Приховати дату (-D)</string>
+    <string name="option_blink">Миготлива двокрапка (-B)</string>
+
+    <string name="header_color">Налаштування кольору</string>
+    <string name="label_color">Колір годинника (-C [0-7])</string>
+    <string name="option_bold">М\'які кольори (-b)</string>
+
+    <string name="header_time_date">Час та дата</string>
+    <string name="option_12h">12-годинний формат (-t)</string>
+    <string name="option_utc">Використовувати UTC (-u)</string>
+    <string name="label_date_format">Формат дати (-f)</string>
+
+    <string name="header_behavior">Поведінка</string>
+    <string name="option_not_quit">Не виходити при натисканні (-n)</string>
+
+    <string name="header_scale">Масштаб</string>
+    <string name="label_vertical_scale">Вертикальний масштаб</string>
+    <string name="label_horizontal_scale">Горизонтальний масштаб</string>
+    <string name="label_clock_size">Розмір годинника (резервний)</string>
+    <string name="label_delay_ms">Затримка (мс) (-d)</string>
+    <string name="label_delay_ns">Додаткова затримка (нс) (-a)</string>
+    <string name="btn_reset">Скинути</string>
+    <string name="btn_info">Інформація</string>
+    <string name="btn_start_clock">Запуск</string>
+
+    <string name="dialog_title">TTY-Clock для Android</string>
+    <string name="dialog_copyright">TTY-Clock Martin Duquesnoy (xorg62@gmail.com), Grey (grey@greytheory.net)\nПорт на Android від Mystery Cat\nВерсія: v1.1.0</string>
+    <string name="dialog_description">Реалізація прапорців tty-clock для Android.\nПідтримуються: -s, -S, -x, -c, -C, -b, -t, -u, -r, -f, -n, -D, -B, -d.</string>
+    <string name="dialog_close">Закрити</string>
+
+    <string name="invalid_format">Невірний формат</string>
+    <string name="am_pm_format">a</string>
+</resources>
